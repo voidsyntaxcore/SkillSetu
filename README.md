@@ -388,7 +388,7 @@ This enables intelligent revision scheduling before important concepts are forgo
 
 <pre><code class="language-bash">
 # Clone the repository
-git clone https://github.com/your-repo/skillsetu.git
+git clone https://github.com/voidsyntaxcore/SkillSetu
 
 # Move into the project
 cd skillsetu
